@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Listview spinner</string>
+    <string-array name="grocey">
+        <item>Fruits</item>
+        <item>Vegetables</item>
+        <item>Dairy Products</item>
+    </string-array>
+</resources>
